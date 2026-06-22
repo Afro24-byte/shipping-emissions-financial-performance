@@ -170,6 +170,56 @@ G --> G4[Strategic Insights]
 G --> G5[Power BI Executive Dashboard]
 
 ```
+---
+
+# Python Transition Intelligence Engine
+
+The project was extended with a Python-based scoring and scenario analysis engine designed to automate transition readiness assessment and support future scalability.
+
+## Core Components
+
+### Dynamic Weight Configuration
+
+Scenario weights are maintained externally through YAML configuration files, allowing scoring methodologies to be modified without changing application code.
+
+### Coverage-Adjusted Scoring
+
+The engine incorporates coverage-adjustment logic to account for differences in KPI availability across reporting periods and organizations.
+
+### Scenario Analysis
+
+The framework evaluates transition readiness under multiple strategic assumptions:
+
+- Base Case
+- Regulatory Pressure
+- Technology Transition
+
+### Sensitivity Analysis
+
+A dedicated sensitivity engine compares scenario outcomes and identifies:
+
+- Best-performing scenario
+- Sensitivity range
+- Transition risk exposure
+- Executive risk flags
+
+## Engine Outputs
+
+The Python engine automatically generates:
+
+- transition_readiness_scores.csv
+- scenario_sensitivity_analysis.csv
+- executive_summary.csv
+
+These outputs support benchmarking, scenario evaluation and executive reporting workflows.
+
+## Technologies Used
+
+- Python
+- Pandas
+- YAML Configuration
+- CSV Data Pipelines
+- Power BI Integration
 
 ---
 
