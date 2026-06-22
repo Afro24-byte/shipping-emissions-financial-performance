@@ -111,7 +111,7 @@ Development of comparative benchmarking outputs and executive reporting dashboar
 
 ---
 
-## Framework Architecture
+## Technical Architecture
 ```mermaid
 flowchart TD
 
@@ -168,6 +168,8 @@ G --> G2[Company Benchmarking]
 G --> G3[Risk Flags]
 G --> G4[Strategic Insights]
 G --> G5[Power BI Executive Dashboard]
+
+```
 
 ---
 
