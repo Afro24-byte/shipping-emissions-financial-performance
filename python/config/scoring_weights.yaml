@@ -1,0 +1,26 @@
+base_case:
+  Environmental Efficiency: 0.20
+  Fleet Transition: 0.20
+  Fuel Transition: 0.15
+  Operational Optimization: 0.10
+  Regulatory Readiness: 0.10
+  Strategic Readiness: 0.15
+  Transition Investment: 0.10
+
+regulatory_pressure:
+  Environmental Efficiency: 0.25
+  Fleet Transition: 0.15
+  Fuel Transition: 0.20
+  Operational Optimization: 0.05
+  Regulatory Readiness: 0.20
+  Strategic Readiness: 0.10
+  Transition Investment: 0.05
+
+technology_transition:
+  Environmental Efficiency: 0.15
+  Fleet Transition: 0.30
+  Fuel Transition: 0.20
+  Operational Optimization: 0.05
+  Regulatory Readiness: 0.10
+  Strategic Readiness: 0.10
+  Transition Investment: 0.10

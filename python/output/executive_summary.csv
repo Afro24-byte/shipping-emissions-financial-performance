@@ -1,0 +1,9 @@
+Company,Year,Best_Scenario,Best_Score,Sensitivity_Range,Risk_Flag
+Company B,2022,technology_transition,2.7233592701451848,19.540229885057474,Low
+Company A,2022,technology_transition,2.148780384975892,14.366998577524893,Low
+Company B,2023,regulatory_pressure,2.919755371357578,11.500000000000004,Low
+Company A,2023,base_case,2.6022483410642088,48.59813084112146,Medium
+Company B,2024,regulatory_pressure,3.1161514725699706,68.19787985865722,High
+Company A,2024,regulatory_pressure,2.9819474700748354,67.77163904235724,High
+Company B,2025,base_case,0.527260439847872,49.99999999999999,Medium
+Company A,2025,base_case,0.43654896632565743,50.0,High

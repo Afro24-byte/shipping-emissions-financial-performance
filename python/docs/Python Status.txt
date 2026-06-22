@@ -1,0 +1,87 @@
+Τέλεια. Το Phase 2 είναι ακριβώς το σημείο όπου το project αρχίζει να φαίνεται πιο “scalable” και όχι απλώς σαν Excel/Power BI dashboard. Θα το στήσουμε σαν μικρό Python analytics engine που μπορεί αργότερα να δεχθεί περισσότερες εταιρείες, έτη και KPIs.
+
+Σκέφτηκε για λίγα δευτερόλεπτα
+
+Προτείνω να ξεκινήσουμε έτσι:
+
+Phase 2 — Python Scoring Engine & Scalability Layer
+
+Στόχος:
+
+Να μετατρέψουμε το scoring logic από Excel/Power BI σε Python, ώστε το project να δείχνει ότι μπορεί να κλιμακωθεί σε περισσότερες ναυτιλιακές εταιρείες.
+
+Προτεινόμενη δομή φακέλων
+shipping-emissions-financial-performance/
+│
+├── python/
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── scoring_engine.py
+│   ├── data_loader.py
+│   ├── config/
+│   │   └── scoring_weights.yaml
+│   ├── notebooks/
+│   │   └── 01_transition_scoring_engine_demo.ipynb
+│   └── output/
+│       └── transition_scores_output.csv
+Τι θα κάνει το Python Engine
+
+Θα παίρνει ως input:
+
+Company
+Year
+Pillar
+Dimension
+KPI
+Raw_Value
+Score_0_10
+Weight
+Evidence_Level
+Data_Availability
+
+Και θα παράγει:
+
+Company
+Year
+Dimension
+Dimension_Score
+Transition_Adjusted_Score
+Rank
+Data_Quality_Flag
+Phase 2 Roadmap
+Step 1 — Define Python-ready scoring logic
+
+Θα μετατρέψουμε τη λογική του Excel σε καθαρούς κανόνες:
+
+Final Score =
+Weighted KPI Score
+- Missing Data Penalty
++ Strategic Readiness Adjustment
+Step 2 — Create input dataset structure
+
+Θα φτιάξουμε ένα καθαρό CSV/Excel format που μπορεί να διαβάζει η Python.
+
+Step 3 — Build scoring_engine.py
+
+Θα υπολογίζει:
+
+Weighted scores
+Dimension scores
+Company-year scores
+Ranking
+Data quality flags
+Step 4 — Create demo notebook
+
+Ένα notebook που δείχνει:
+
+Load dataset
+Run scoring engine
+Compare companies
+Export results
+Step 5 — GitHub polish
+
+Θα προσθέσουμε README, comments, usage instructions και portfolio positioning.
+
+Άρα το πρώτο πρακτικό βήμα
+
+Να δημιουργήσουμε τώρα το Python Scoring Engine Specification v1.0.
