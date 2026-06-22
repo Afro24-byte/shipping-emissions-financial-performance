@@ -110,6 +110,67 @@ Application of reliability-adjusted scoring principles to improve analytical con
 Development of comparative benchmarking outputs and executive reporting dashboards.
 
 ---
+
+## Framework Architecture
+```mermaid
+flowchart TD
+
+A[Data Sources]
+
+A --> A1[ESG Reports]
+A --> A2[Sustainability Reports]
+A --> A3[Annual Reports]
+A --> A4[Fleet Data]
+A --> A5[Emissions Data]
+A --> A6[Regulatory Disclosures]
+
+A --> B[KPI Scoring Framework]
+
+B --> B1[KPI Standardization]
+B --> B2[Evidence Reliability Assessment]
+B --> B3[Multi-Year Scoring Methodology]
+B --> B4[Adjusted Final Score 0-10]
+
+B --> C[Category Aggregation]
+
+C --> C1[Environmental Efficiency]
+C --> C2[Fleet Transition]
+C --> C3[Fuel Transition]
+C --> C4[Operational Optimization]
+C --> C5[Regulatory Readiness]
+C --> C6[Strategic Readiness]
+C --> C7[Transition Investment]
+
+C --> D[Python Scoring Engine v4.0]
+
+D --> D1[Dynamic YAML Weight Loading]
+D --> D2[Coverage Adjustment Logic]
+D --> D3[Scenario-Based Scoring]
+D --> D4[Ranking Engine]
+
+D --> E[Scenario Analysis]
+
+E --> E1[Base Case]
+E --> E2[Regulatory Pressure]
+E --> E3[Technology Transition]
+
+E --> F[Sensitivity Engine]
+
+F --> F1[Scenario Comparison]
+F --> F2[Best Scenario Detection]
+F --> F3[Sensitivity Range Analysis]
+F --> F4[Risk Classification]
+
+F --> G[Executive Output Layer]
+
+G --> G1[Transition Readiness Scores]
+G --> G2[Company Benchmarking]
+G --> G3[Risk Flags]
+G --> G4[Strategic Insights]
+G --> G5[Power BI Executive Dashboard]
+
+---
+
 # Dashboard Preview
 
 ## Executive Overview
